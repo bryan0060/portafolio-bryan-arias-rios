@@ -39,35 +39,52 @@ const Education = () => {
           <h3 className="subsection-title">Certificaciones</h3>
           
           <div className="certification-card">
-            <div className="certification-header">
-              <div className="certification-icon">
-                <FaTasks />
+            <div className="certification-body">
+              <div className="certification-content">
+                <div className="certification-header">
+                  <div className="certification-icon">
+                    <FaTasks />
+                  </div>
+                  <div className="certification-info">
+                    <h4 className="certification-name">Scrum Fundamentals Certified</h4>
+                    <p className="certification-issuer">SCRUMstudy – VMEdu</p>
+                    <p className="certification-id">ID: 1126202</p>
+                  </div>
+                </div>
+                <p className="certification-description">
+                  Certificación en fundamentos de la metodología ágil Scrum, incluyendo 
+                  roles, eventos, artefactos y principios del framework.
+                </p>
+                <div className="certification-skills">
+                  <span className="skill-tag">Metodologías Ágiles</span>
+                  <span className="skill-tag">Scrum</span>
+                  <span className="skill-tag">Gestión de Proyectos</span>
+                </div>
+                <div className="certification-verify">
+                  <Button
+                    variant="primary"
+                    size="small"
+                    icon={<FaExternalLinkAlt />}
+                    href="https://www.scrumstudy.com/certification/verify?type=SFC&number=1126202"
+                    target="_blank"
+                  >
+                    Verificar Certificación
+                  </Button>
+                </div>
               </div>
-              <div className="certification-info">
-                <h4 className="certification-name">Scrum Fundamentals Certified</h4>
-                <p className="certification-issuer">SCRUMstudy – VMEdu</p>
-                <p className="certification-id">ID: 1126202</p>
-              </div>
-            </div>
-            <p className="certification-description">
-              Certificación en fundamentos de la metodología ágil Scrum, incluyendo 
-              roles, eventos, artefactos y principios del framework.
-            </p>
-            <div className="certification-skills">
-              <span className="skill-tag">Metodologías Ágiles</span>
-              <span className="skill-tag">Scrum</span>
-              <span className="skill-tag">Gestión de Proyectos</span>
-            </div>
-            <div className="certification-verify">
-              <Button
-                variant="primary"
-                size="small"
-                icon={<FaExternalLinkAlt />}
-                href="https://www.scrumstudy.com/certification/verify?type=SFC&number=1126202"
+              <a
+                href="https://i.ibb.co/jPv3d6Yh/1126202-SFC-Bryan-Arias-Rios.jpg"
                 target="_blank"
+                rel="noopener noreferrer"
+                className="certification-image-link"
               >
-                Verificar Certificación
-              </Button>
+                <img
+                  src="https://i.ibb.co/jPv3d6Yh/1126202-SFC-Bryan-Arias-Rios.jpg"
+                  alt="Certificado Scrum Fundamentals - Bryan Arias Rios"
+                  className="certification-image"
+                />
+                <span className="certification-image-overlay">Ver certificado</span>
+              </a>
             </div>
           </div>
         </div>
