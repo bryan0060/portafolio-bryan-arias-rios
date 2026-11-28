@@ -1,4 +1,4 @@
-# Portfolio - Bryan Arias Ríos
+# Portafolio - Bryan Arias Ríos
 
 Portafolio profesional de Bryan Arias Rios, desarrollador Full Stack Junior, diseñado para destacar proyectos reales, experiencia técnica y habilidades en desarrollo web y móvil además de futuro aprendizaje en IA y automatizaciones.
 
