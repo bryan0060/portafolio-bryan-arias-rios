@@ -33,11 +33,11 @@ Bryan es Ingeniero Informático y Desarrollador Full Stack con experiencia en el
 ### Desarrollador Full Stack — Noah Technology Solutions
 **Enero 2025 – Mayo 2026**
 
-- Lideró el desarrollo de extremo a extremo (Frontend, Backend y Mobile Híbrido) para aplicaciones web y móviles utilizando React y Node.js/Python (Usando librerias de alta complejidad como lo es Mediapipe y pyrplidar), incrementando la eficiencia de entrega en un 30%.
-- Diseñó e implementó APIs REST robustas y servicios backend optimizados para alta concurrencia, asegurando integraciones fluidas entre sistemas web y móviles.
-- Gestionó bases de datos SQL (PostgreSQL/MySQL) y NoSQL, aplicando modelado relacional complejo, indexación y optimización de consultas para reducir los tiempos de respuesta de los servicios.
-- Lideró revisiones de código (Code Reviews) y pruebas de rendimiento para garantizar la calidad del software y el cumplimiento de estándares UI/UX y de diseño responsivo.
-- Coordinó despliegues en entornos Cloud (AWS/Supabase/Firebase) bajo la metodología Scrum, garantizando la integración continua mediante Git/GitHub.
+- Desarrolló e integró funcionalidades de extremo a extremo (Frontend, Backend y Mobile Híbrido) para aplicaciones web y móviles utilizando TypeScript, React, Node.js y Python, optimizando los tiempos de entrega mediante arquitecturas modulares y desacopladas.
+- Diseñó e implementó APIs RESTful robustas y servicios backend optimizados para alta concurrencia y sincronización en tiempo real, asegurando integraciones fluidas entre clientes web y móviles.
+- Diseñó y administró bases de datos relacionales (PostgreSQL, MySQL) y NoSQL, aplicando modelado de datos, políticas de seguridad (RLS), indexación y optimización de consultas SQL para reducir los tiempos de respuesta del servidor.
+- Participó activamente en revisiones de código (Code Reviews) y pruebas de rendimiento para garantizar código limpio, mantenible y el cumplimiento de estándares UI/UX responsivos.
+- Ejecutó despliegues en entornos Cloud (AWS, Supabase, Firebase, Vercel) bajo metodologías ágiles (Scrum), gestionando el control de versiones e integración continua mediante Git/GitHub.
 
 ## Proyectos destacados
 
