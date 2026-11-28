@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaBriefcase, FaServer, FaLayerGroup, FaDatabase } from 'react-icons/fa';
+import { FaBriefcase, FaServer, FaLayerGroup, FaDatabase, FaRobot } from 'react-icons/fa';
 import { PERSONAL_INFO } from '../data/constants';
 import './Experience.css';
 
@@ -8,17 +8,22 @@ const Experience = () => {
     {
       icon: <FaLayerGroup />,
       title: "Desarrollo Frontend",
-      description: "Construcción de interfaces web dinámicas, responsivas y orientadas a rendimiento con React y TypeScript"
+      description: "Construcción de SPAs dinámicas, responsivas y modulares con React, TypeScript y Tailwind CSS"
     },
     {
       icon: <FaServer />,
-      title: "Arquitectura Backend",
-      description: "Diseño e implementación de APIs RESTful escalables y lógica de negocio con Node.js y Python"
+      title: "Backend y APIs",
+      description: "Diseño e implementación de APIs RESTful, servicios serverless y lógica de negocio con Node.js y Python"
     },
     {
       icon: <FaDatabase />,
-      title: "Bases de Datos y Cloud",
-      description: "Modelado relacional en PostgreSQL, optimización de consultas SQL y despliegues en producción"
+      title: "Bases de Datos y Calidad",
+      description: "Modelado en PostgreSQL/MySQL, optimización SQL, pruebas funcionales y Code Reviews"
+    },
+    {
+      icon: <FaRobot />,
+      title: "Flujos con IA y Automatización",
+      description: "Integración de agentes de código (Claude Code, OpenCode, MCPs) y automatización para acelerar entregas"
     }
   ];
 
@@ -45,8 +50,8 @@ const Experience = () => {
           <div className="experience-description">
             <p>
               Como Desarrollador Full Stack en Noah Technology Solutions, participé en el ciclo completo de 
-              construcción de aplicaciones web, enfocándome en el desarrollo de interfaces reactivas, 
-              integración de APIs RESTful y optimización de bases de datos para entornos de producción.
+              construcción de aplicaciones web, enfocándome en interfaces reactivas, APIs RESTful, 
+              optimización de bases de datos y flujos modernos de ingeniería asistidos por IA.
             </p>
           </div>
 
@@ -72,16 +77,16 @@ const Experience = () => {
                 garantizando código limpio, modular y mantenible.
               </li>
               <li>
-                Implementé sincronización de datos en tiempo real y mecanismos de persistencia offline para 
-                asegurar la continuidad operativa de las aplicaciones.
+                Implementé sincronización de datos en tiempo real, persistencia offline y automatización de 
+                flujos operativos conectados a servicios backend.
               </li>
               <li>
-                Diseñé y administré esquemas relacionales en PostgreSQL y MySQL, optimizando consultas e índices 
-                para mejorar los tiempos de respuesta del servidor.
+                Diseñé esquemas relacionales en PostgreSQL y MySQL, optimizando consultas e índices para 
+                mejorar los tiempos de respuesta del servidor.
               </li>
               <li>
-                Colaboré bajo marcos de trabajo ágiles (Scrum), gestionando entregas iterativas mediante control 
-                de versiones en Git/GitHub y revisiones de código.
+                Ejecuté pruebas funcionales, revisiones de código (Code Reviews) y documentación técnica bajo 
+                metodología Scrum, apoyado en agentes de IA (Claude Code, OpenCode/MCPs) y Git/GitHub.
               </li>
             </ul>
           </div>

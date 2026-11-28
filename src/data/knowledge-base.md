@@ -12,7 +12,7 @@
 - Portafolio: https://bryanarias.vercel.app/
 
 ## Resumen profesional
-Bryan es Ingeniero Informático y Desarrollador Full Stack con experiencia en el diseño, desarrollo y despliegue de aplicaciones web y móviles híbridas de alto rendimiento. Es especialista en el ecosistema JavaScript (React, React Native, Angular, Node.js) y Python (Django REST Framework, FastAPI), enfocado en la construcción de APIs REST escalables, arquitectura de microservicios y consumo de datos en tiempo real. Domina bases de datos relacionales (PostgreSQL, MySQL, SQLServer, Supabase) y NoSQL (Firestore, MongoDb), tiene fundamentos en integración de servicios Cloud (AWS, Firebase) y trabaja con metodologías ágiles (Scrum Certified). Ha demostrado capacidad para optimizar el rendimiento de código, liderar revisiones técnicas e integrar mejores prácticas de diseño UI/UX.
+Bryan es estudiante de 8.° semestre de Ingeniería Informática en la Corporación Universitaria Unilasallista y Desarrollador Full Stack, habilitado para iniciar etapa práctica empresarial en el primer semestre de 2027. Cuenta con experiencia práctica en el diseño, desarrollo y despliegue de aplicaciones web modulares y soluciones de software utilizando JavaScript/TypeScript, React, Node.js y Python, con enfoque en APIs REST escalables, automatización de flujos y consumo de datos en tiempo real. Maneja bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y NoSQL/BaaS (Supabase, Firebase, MongoDB), fundamentos en Cloud y DevOps (AWS, Docker, Git/GitHub) y metodologías ágiles (Scrum). Además, integra flujos de desarrollo asistidos por IA y agentes (Claude Code, OpenCode con MCPs y skills, Codex, Figma y asistentes LLM) junto con pruebas, documentación técnica y revisiones de código (Code Reviews) para entregar soluciones limpias, mantenibles y orientadas a calidad, con nivel de inglés B2.
 
 ## Habilidades técnicas
 
@@ -33,11 +33,11 @@ Bryan es Ingeniero Informático y Desarrollador Full Stack con experiencia en el
 ### Desarrollador Full Stack — Noah Technology Solutions
 **Enero 2025 – Mayo 2026**
 
-- Desarrolló e integró funcionalidades de extremo a extremo (Frontend, Backend y Mobile Híbrido) para aplicaciones web y móviles utilizando TypeScript, React, Node.js y Python, optimizando los tiempos de entrega mediante arquitecturas modulares y desacopladas.
-- Diseñó e implementó APIs RESTful robustas y servicios backend optimizados para alta concurrencia y sincronización en tiempo real, asegurando integraciones fluidas entre clientes web y móviles.
-- Diseñó y administró bases de datos relacionales (PostgreSQL, MySQL) y NoSQL, aplicando modelado de datos, políticas de seguridad (RLS), indexación y optimización de consultas SQL para reducir los tiempos de respuesta del servidor.
-- Participó activamente en revisiones de código (Code Reviews) y pruebas de rendimiento para garantizar código limpio, mantenible y el cumplimiento de estándares UI/UX responsivos.
-- Ejecutó despliegues en entornos Cloud (AWS, Supabase, Firebase, Vercel) bajo metodologías ágiles (Scrum), gestionando el control de versiones e integración continua mediante Git/GitHub.
+- Desarrolló e integró funcionalidades de extremo a extremo (Frontend y Backend) para aplicaciones web utilizando TypeScript, React, Node.js y Python, aplicando arquitecturas limpias, modulares y desacopladas.
+- Diseñó e implementó APIs RESTful, backends serverless y sincronización de datos en tiempo real con soporte offline, asegurando integraciones estables y continuidad operativa.
+- Modeló y administró bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y NoSQL (Supabase, Firebase), aplicando indexación y optimización de consultas SQL para reducir tiempos de respuesta.
+- Ejecutó pruebas funcionales y de rendimiento, documentación técnica, seguimiento de requerimientos y revisiones de código (Code Reviews) para asegurar la calidad del software antes de cada despliegue.
+- Incorporó flujos de desarrollo asistidos por IA y agentes de programación (Claude Code, OpenCode con MCPs y skills, Codex, Figma y asistentes LLM como Claude, ChatGPT y Gemini) junto con Git/GitHub y Docker bajo metodología Scrum para acelerar entregas y depuración con criterio técnico.
 
 ## Proyectos destacados
 
