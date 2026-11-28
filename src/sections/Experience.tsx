@@ -1,24 +1,24 @@
 import React from 'react';
-import { FaBriefcase, FaRocket, FaUsers, FaCode } from 'react-icons/fa';
+import { FaBriefcase, FaServer, FaLayerGroup, FaDatabase } from 'react-icons/fa';
 import { PERSONAL_INFO } from '../data/constants';
 import './Experience.css';
 
 const Experience = () => {
   const responsibilities = [
     {
-      icon: <FaCode />,
-      title: "Desarrollo de Aplicaciones",
-      description: "Desarrollo de aplicaciones web y móviles a la medida según necesidades del cliente"
+      icon: <FaLayerGroup />,
+      title: "Desarrollo Frontend",
+      description: "Construcción de interfaces web dinámicas, responsivas y orientadas a rendimiento con React y TypeScript"
     },
     {
-      icon: <FaUsers />,
-      title: "Trabajo con Clientes",
-      description: "Levantamiento de requerimientos y comunicación directa con clientes reales"
+      icon: <FaServer />,
+      title: "Arquitectura Backend",
+      description: "Diseño e implementación de APIs RESTful escalables y lógica de negocio con Node.js y Python"
     },
     {
-      icon: <FaRocket />,
-      title: "Despliegue en Producción",
-      description: "Implementación y mantenimiento de soluciones funcionales en producción"
+      icon: <FaDatabase />,
+      title: "Bases de Datos y Cloud",
+      description: "Modelado relacional en PostgreSQL, optimización de consultas SQL y despliegues en producción"
     }
   ];
 
@@ -38,15 +38,15 @@ const Experience = () => {
             <div className="experience-info">
               <h3 className="experience-position">{PERSONAL_INFO.company.role}</h3>
               <h4 className="experience-company">{PERSONAL_INFO.company.name}</h4>
-              <p className="experience-date">2023 - Presente</p>
+              <p className="experience-date">Enero 2025 - Mayo 2026</p>
             </div>
           </div>
 
           <div className="experience-description">
             <p>
-              Como Desarrollador fullstack en Noah Technology Solutions, lidero el desarrollo de soluciones
-              tecnológicas personalizadas para clientes, desde la conceptualización hasta el
-              despliegue en producción.
+              Como Desarrollador Full Stack en Noah Technology Solutions, participé en el ciclo completo de 
+              construcción de aplicaciones web, enfocándome en el desarrollo de interfaces reactivas, 
+              integración de APIs RESTful y optimización de bases de datos para entornos de producción.
             </p>
           </div>
 
@@ -65,15 +65,23 @@ const Experience = () => {
           </div>
 
           <div className="experience-skills">
-            <h5 className="skills-title">Logros y Metodologías:</h5>
+            <h5 className="skills-title">Impacto Técnico y Metodologías:</h5>
             <ul className="skills-list">
-              <li>Desarrollo de sistemas Full Stack con arquitectura frontend-backend separada</li>
-              <li>Implementación de almacenamiento offline y sincronización de datos</li>
-              <li>Gestion de la persistencia y modelado de datos en bases de datos relacionales (PostgreSQL / MySQL),
-                optimizando consultas para asegurar la disponibilidad de la información.
+              <li>
+                Desarrollé e integré aplicaciones Full Stack bajo arquitecturas desacopladas (Frontend/Backend), 
+                garantizando código limpio, modular y mantenible.
               </li>
-              <li>Uso de metodologías ágiles (Scrum) para la gestión e itineración de entregables, colaborando mediante
-                control de versiones en Git/GitHub.
+              <li>
+                Implementé sincronización de datos en tiempo real y mecanismos de persistencia offline para 
+                asegurar la continuidad operativa de las aplicaciones.
+              </li>
+              <li>
+                Diseñé y administré esquemas relacionales en PostgreSQL y MySQL, optimizando consultas e índices 
+                para mejorar los tiempos de respuesta del servidor.
+              </li>
+              <li>
+                Colaboré bajo marcos de trabajo ágiles (Scrum), gestionando entregas iterativas mediante control 
+                de versiones en Git/GitHub y revisiones de código.
               </li>
             </ul>
           </div>
