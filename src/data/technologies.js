@@ -8,6 +8,9 @@ import {
   FaGitAlt,
   FaGithub,
   FaDatabase,
+  FaRobot,
+  FaTerminal,
+  FaCode
 } from 'react-icons/fa';
 
 import { 
@@ -25,17 +28,17 @@ import {
   SiDocker,
   SiNextdotjs,
   SiSupabase,
-  SiMicrosoftsqlserver,
   SiFastapi,
   SiFlutter,
-  SiVite
+  SiVite,
+  SiFigma
 } from 'react-icons/si';
 
 export const TECH_STACK = {
   frontend: [
     { name: "React", icon: FaReact, color: "#61DAFB" },
     { name: "Next.js", icon: SiNextdotjs, color: "#4b4b4b" },
-    {name: "Vitejs", icon: SiVite, color: "#646CFF"},
+    { name: "Vitejs", icon: SiVite, color: "#646CFF" },
     { name: "Angular", icon: FaAngular, color: "#DD0031" },
     { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
@@ -50,12 +53,12 @@ export const TECH_STACK = {
     { name: "Node.js", icon: FaNode, color: "#339933" },
     { name: "FastAPI", icon: SiFastapi, color: "#00938D" }
   ],
-  
-  mobile: [
-    { name: "Ionic", icon: SiIonic, color: "#3880FF" },
-    { name: "Flutter", icon: SiFlutter, color: "#02569B" },
-    { name: "Flutterflow", icon: SiFlutter, color: "#02569B" }
-    
+
+  aiTools: [
+    { name: "OpenCode (MCPs)", icon: FaRobot, color: "#10B981" },
+    { name: "Claude Code", icon: FaTerminal, color: "#D97757" },
+    { name: "Codex / LLMs", icon: FaCode, color: "#4285F4" },
+    { name: "Figma", icon: SiFigma, color: "#F24E1E" }
   ],
   
   databases: [
@@ -65,6 +68,12 @@ export const TECH_STACK = {
     { name: "PostgreSQL", icon: SiPostgresql, color: "#336791" },
     { name: "Supabase", icon: SiSupabase, color: "#3ECF8E" },
     { name: "SQL Server", icon: FaDatabase, color: "#CC2927" }
+  ],
+  
+  mobile: [
+    { name: "Ionic", icon: SiIonic, color: "#3880FF" },
+    { name: "Flutter", icon: SiFlutter, color: "#02569B" },
+    { name: "Flutterflow", icon: SiFlutter, color: "#02569B" }
   ],
   
   tools: [
@@ -79,18 +88,18 @@ export const TECH_STACK = {
 
 export const LEARNING_AREAS = [
   {
-    title: "IA Engineering",
-    description: "Fundamentos de inteligencia artificial aplicada al desarrollo de software",
+    title: "Agentes de IA y Orquestación",
+    description: "Diseño de flujos agénticos, integración de MCPs, skills y automatización de desarrollo",
     status: "En progreso"
   },
   {
-    title: "Cloud Computing",
-    description: "Implementación y administración de servicios e infraestructura en la nube",
+    title: "Data Engineering",
+    description: "Modelado analítico, pipelines ETL, procesamiento de datos y optimización SQL avanzada",
     status: "En progreso"
   },
   {
-    title: "Soluciones Inteligentes",
-    description: "Integración de IA en aplicaciones web para mejorar la experiencia del usuario",
+    title: "Arquitectura Cloud y DevOps",
+    description: "Despliegues escalables, contenedores Docker e infraestructura en AWS y entornos serverless",
     status: "En progreso"
   }
 ];

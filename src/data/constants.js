@@ -28,8 +28,8 @@ export const ABOUT_TEXT = {
   title: "Sobre Mí",
   description: [
     "Desarrollador Full Stack Junior con experiencia en proyectos reales, capaz de entregar soluciones completas desde frontend hasta backend.",
-    "Manejo tecnologías como React, Angular, TypeScript, JavaScript, Django REST Framework, Firebase, Ionic y FlutterFlow. Me caracterizo por escribir código limpio, ser autodidacta y adaptarme rápidamente a nuevos retos.",
-    "De forma paralela, me encuentro en proceso de aprendizaje en áreas como IA Engineering y Data Engineering, con el objetivo de integrar soluciones inteligentes y basadas en datos en proyectos futuros, sin perder el enfoque principal en el desarrollo Full Stack."
+    "Manejo tecnologías como AWS, React, Angular, TypeScript, JavaScript, Django REST Framework, Firebase, Ionic, Flutter y FlutterFlow. Me caracterizo por escribir código limpio, ser autodidacta y adaptarme rápidamente a nuevos retos.",
+    "Integro flujos de trabajo asistidos por IA y agentes de programación —como OpenCode (con MCPs y skills), Claude Code, Codex, asistentes LLM y Figma— para acelerar la implementación, el prototipado, las pruebas y la depuración manteniendo criterio técnico y calidad de código."
   ]
 };
 

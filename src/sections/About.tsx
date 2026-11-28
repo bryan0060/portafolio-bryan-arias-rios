@@ -11,38 +11,36 @@ const About = () => {
       </div>
 
       <div className="about-content">
-        {ABOUT_TEXT.description.map((paragraph: string, index: number) => (<p
-          key={index}
-          className="about-paragraph animate-fadeInUp"
-          style={{ animationDelay: `${index * 0.2}s` }}
-        >
-          {paragraph}
-        </p>
+        {ABOUT_TEXT.description.map((paragraph: string, index: number) => (
+          <p
+            key={index}
+            className="about-paragraph animate-fadeInUp"
+            style={{ animationDelay: `${index * 0.2}s` }}
+          >
+            {paragraph}
+          </p>
         ))}
       </div>
 
       <div className="about-highlights">
         <div className="highlight-card animate-scaleIn delay-300">
-
-          <h3 className="highlight-title">Full Stack</h3>
+          <h3 className="highlight-title">Arquitectura Full Stack</h3>
           <p className="highlight-text">
-            Desarrollo completo de aplicaciones web y móviles con arquitectura frontend-backend
+            Desarrollo integral de aplicaciones web, APIs RESTful y bases de datos relacionales
           </p>
         </div>
 
         <div className="highlight-card animate-scaleIn delay-400">
-
-          <h3 className="highlight-title">Proyectos Reales</h3>
+          <h3 className="highlight-title">Flujos con IA y Agentes</h3>
           <p className="highlight-text">
-            Experiencia práctica trabajando con clientes y soluciones en producción
+            Integración de OpenCode (MCPs/skills), Claude Code y LLMs para acelerar entregas con rigor
           </p>
         </div>
 
         <div className="highlight-card animate-scaleIn delay-500">
-
-          <h3 className="highlight-title">Aprendizaje Continuo</h3>
+          <h3 className="highlight-title">Calidad y Agilidad</h3>
           <p className="highlight-text">
-            En constante formación en IA Engineering y Data Engineering
+            Código limpio, pruebas funcionales, Code Reviews y despliegues continuos bajo Scrum
           </p>
         </div>
       </div>

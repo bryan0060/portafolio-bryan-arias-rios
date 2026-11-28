@@ -22,7 +22,7 @@ const TechStack = () => {
         <h2 className="section-title">Stack Tecnológico</h2>
         <div className="title-underline"></div>
         <p className="section-subtitle">
-          Tecnologías y herramientas que domino para crear soluciones completas
+          Tecnologías, herramientas y flujos asistidos por IA que domino para crear soluciones completas
         </p>
       </div>
 
@@ -45,6 +45,20 @@ const TechStack = () => {
           <h3 className="category-title">Backend</h3>
           <div className="tech-grid">
             {TECH_STACK.backend.map((tech: TechItem, index: number) => (
+              <TechBadge 
+                key={index}
+                name={tech.name}
+                icon={tech.icon}
+                color={tech.color}
+              />
+            ))}
+          </div>
+        </div>
+
+        <div className="tech-category animate-fadeInUp delay-150">
+          <h3 className="category-title">IA, Agentes y Flujos</h3>
+          <div className="tech-grid">
+            {TECH_STACK.aiTools.map((tech: TechItem, index: number) => (
               <TechBadge 
                 key={index}
                 name={tech.name}
