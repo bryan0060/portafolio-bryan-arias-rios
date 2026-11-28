@@ -53,7 +53,9 @@ export const TECH_STACK = {
   
   mobile: [
     { name: "Ionic", icon: SiIonic, color: "#3880FF" },
+    { name: "Flutter", icon: SiFlutter, color: "#02569B" },
     { name: "Flutterflow", icon: SiFlutter, color: "#02569B" }
+    
   ],
   
   databases: [
