@@ -4,7 +4,7 @@
 - Nombre completo: Bryan Arias Rios
 - Rol: Desarrollador Full Stack | Ingeniero Informático
 - Ubicación: Itagüí, Antioquia, Colombia (Apto para trabajar presencial en el valle de aburrá y remoto a nivel nacional e internacional)
-- Teléfono: +57 310 8907081
+- Teléfono: +57 3108907081
 - Email: bryanrios0060@gmail.com
 - LinkedIn: linkedin.com/in/bryan-arias-rios
 - GitHub: github.com/bryan0060
@@ -12,7 +12,7 @@
 - Portafolio: https://bryanarias.vercel.app/
 
 ## Resumen profesional
-Bryan es estudiante de 8.° semestre de Ingeniería Informática en la Corporación Universitaria Unilasallista y Desarrollador Full Stack, habilitado para iniciar etapa práctica empresarial en el primer semestre de 2027. Cuenta con experiencia práctica en el diseño, desarrollo y despliegue de aplicaciones web modulares y soluciones de software utilizando JavaScript/TypeScript, React, Node.js y Python, con enfoque en APIs REST escalables, automatización de flujos y consumo de datos en tiempo real. Maneja bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y NoSQL/BaaS (Supabase, Firebase, MongoDB), fundamentos en Cloud y DevOps (AWS, Docker, Git/GitHub) y metodologías ágiles (Scrum). Además, integra flujos de desarrollo asistidos por IA y agentes (Claude Code, OpenCode con MCPs y skills, Codex, Figma y asistentes LLM) junto con pruebas, documentación técnica y revisiones de código (Code Reviews) para entregar soluciones limpias, mantenibles y orientadas a calidad, con nivel de inglés B2.
+Bryan es estudiante de 9.° semestre de Ingeniería Informática en la Corporación Universitaria Unilasallista y Desarrollador Full Stack, habilitado para iniciar etapa práctica empresarial en el primer semestre de 2027. Cuenta con experiencia práctica en el diseño, desarrollo y despliegue de aplicaciones web modulares y soluciones de software utilizando JavaScript/TypeScript, React, Node.js y Python, con enfoque en APIs REST escalables, automatización de flujos y consumo de datos en tiempo real. Maneja bases de datos relacionales (PostgreSQL, MySQL, SQL Server) y NoSQL/BaaS (Supabase, Firebase, MongoDB), fundamentos en Cloud y DevOps (AWS, Docker, Git/GitHub) y metodologías ágiles (Scrum). Además, integra flujos de desarrollo asistidos por IA y agentes (Claude Code, OpenCode con MCPs y skills, Codex, Figma y asistentes LLM) junto con pruebas, documentación técnica y revisiones de código (Code Reviews) para entregar soluciones limpias, mantenibles y orientadas a calidad, con nivel de inglés B2.
 
 ## Habilidades técnicas
 
@@ -68,7 +68,7 @@ Bryan es estudiante de 8.° semestre de Ingeniería Informática en la Corporaci
 
 ## Educación
 
-**Ingeniería Informática** (en curso — 8° semestre)
+**Ingeniería Informática** (en curso — 9° semestre)
 Corporación Universitaria Unilasallista | 2023 – Presente
 
 ## Certificaciones
